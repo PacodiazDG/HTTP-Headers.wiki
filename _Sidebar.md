@@ -1,4 +1,0 @@
-[Home](./)
-
-### vulnerability list (Web)
-
